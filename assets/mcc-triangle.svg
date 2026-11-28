@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MCC Token triangle">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd5dc"/><stop offset=".25" stop-color="#ff687f"/><stop offset=".58" stop-color="#f31348"/><stop offset="1" stop-color="#650c2a"/></linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#ff8ea1"/><stop offset="1" stop-color="#9d092f"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M256 31 480 444H32Z" fill="#e7194d" opacity=".22" filter="url(#glow)"/>
+  <path d="M256 31 480 444H32Z" fill="none" stroke="url(#metal)" stroke-width="18" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M256 83 433 412H79Z" fill="#16030b" stroke="#ff6680" stroke-opacity=".65" stroke-width="4"/>
+  <path d="M256 127 388 374H124Z" fill="url(#inner)" opacity=".95"/>
+  <path d="M256 127 256 374H124Z" fill="#ffb7c3" opacity=".13"/>
+  <path d="M256 127 388 374H256Z" fill="#4d071c" opacity=".35"/>
+  <path d="M256 127V374M124 374H388" fill="none" stroke="#ffd5dc" stroke-opacity=".75" stroke-width="5"/>
+  <path d="M256 31 480 444" stroke="#ffe0e6" stroke-opacity=".4" stroke-width="3"/>
+  <circle cx="256" cy="31" r="8" fill="#fff0f3"/>
+</svg>
