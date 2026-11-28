@@ -1,0 +1,21 @@
+# MCC Token — Stellar public-network asset profile
+# Hosted at https://mccxlm.pages.dev/.well-known/stellar.toml
+# Confirm the issuer's issuance-authority and supply policy before publishing as final metadata.
+
+VERSION="2.0.0"
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+
+ORG_NAME="MCC Token"
+ORG_URL="https://mccxlm.pages.dev"
+ORG_LOGO="https://mccxlm.pages.dev/assets/mcc-triangle.png"
+ORG_DESCRIPTION="MCC Token is presented as a digital asset on the Stellar network. This profile provides the asset identifier, token artwork, and public project website. Market value and future adoption are not guaranteed and depend on liquidity, community participation, issuer practices, and real-world utility."
+
+[[CURRENCIES]]
+code="MCC"
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name="MCC Token"
+display_decimals=7
+desc="MCC Token is a Stellar-based digital asset profile presented around a forward-looking vision of borderless digital value. The Stellar network provides the underlying public-ledger infrastructure for issuing, holding, and exchanging assets. The token's market value, utility, adoption, supply, and future performance depend on issuer actions and market conditions; no growth or return is promised."
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity. This metadata does not constitute financial advice or a guarantee of redemption, collateral, or value."
+image="https://mccxlm.pages.dev/assets/mcc-triangle.png"
+is_unlimited=true
