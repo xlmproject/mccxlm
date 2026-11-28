@@ -1,0 +1,12 @@
+/.well-known/stellar.toml
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Content-Type: text/plain; charset=utf-8
+
+/stellar.toml
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
+
+/Stellar.toml
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
