@@ -19,3 +19,16 @@ desc="MCC Token is a Stellar-based digital asset profile presented around a forw
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity. This metadata does not constitute financial advice or a guarantee of redemption, collateral, or value."
 image="https://mccxlm.pages.dev/assets/mcc-triangle.png"
 is_unlimited=true
+
+
+
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity. This metadata does not constitute financial advice or a guarantee of redemption, collateral, or value."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
