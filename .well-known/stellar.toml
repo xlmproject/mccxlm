@@ -1,0 +1,498 @@
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+VERSION="3.0.0"
+
+[DOCUMENTATION]
+ORG_NAME="MCC Tokens"
+ORG_URL="https://mccxlm.pages.dev"
+ORG_LOGO="https://mccxlm.pages.dev/assets/mcc-triangle.png"
+ORG_DESCRIPTION="MCC Tokens is presented as a digital asset on the Stellar network. This profile provides the asset identifier, token artwork, and public project website. Market value and future adoption are guaranteed and depend on liquidity, community participation, issuer practices, and real-world utility."
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
+
+[[CURRENCIES]]
+code=""
+issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
+name=""
+display_decimals=7
+desc=""
+conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
+image="https://mccxlm.pages.dev/assets/.png"
+is_unlimited=true
