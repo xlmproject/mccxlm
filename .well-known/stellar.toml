@@ -8,491 +8,471 @@ ORG_LOGO="https://mccxlm.pages.dev/assets/mcc-triangle.png"
 ORG_DESCRIPTION="MCC Tokens is presented as a digital asset on the Stellar network. This profile provides the asset identifier, token artwork, and public project website. Market value and future adoption are guaranteed and depend on liquidity, community participation, issuer practices, and real-world utility."
 
 [[CURRENCIES]]
-code=""
+code="ALIBABA"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="ALIBABA"
 display_decimals=7
-desc=""
+desc="ALIBABA TOKEN – Inspired by global commerce and digital innovation, built to embrace new opportunities and a limitless future. Think global. Move forward. Rise higher!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/ALIBABA.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="ALPHABET"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="ALPHABET"
 display_decimals=7
-desc=""
+desc="ALPHABET TOKEN – Inspired by innovation, technology, and the power of information. Connecting ideas to tomorrow and turning bold visions into new possibilities. Think bigger. Shape the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/ALPHABET.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="AMAZON"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="AMAZON"
 display_decimals=7
-desc=""
+desc="AMAZON TOKEN – Inspired by global reach, endless possibilities, and digital innovation. A bold vision for a connected world where ambition meets opportunity. Go beyond. Think bigger. Reach further!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/AMAZON.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="APPLE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="APPLE"
 display_decimals=7
-desc=""
+desc="APPLE TOKEN – Inspired by creativity, elegance, and groundbreaking technology. A symbol of innovation with a vision that pushes beyond limits. Stay inspired. Think different. Move forward!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/APPLE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="ATI"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="ATI"
 display_decimals=7
-desc=""
+desc="ATI TOKEN – Driven by industrial strength, advanced technology, and bold ambition. Built around a vision of progress, power, and limitless possibilities. Stay strong. Keep advancing!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/ATI.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="BECTON"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="BECTON"
 display_decimals=7
-desc=""
+desc="BECTON TOKEN – Inspired by healthcare innovation, scientific progress, and a healthier tomorrow. A vision of discovery, precision, and endless possibilities. Innovate today. Empower tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/BECTON.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="BIOGEN"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="BIOGEN"
 display_decimals=7
-desc=""
+desc="BIOGEN TOKEN – Inspired by biotechnology, scientific breakthroughs, and the power of discovery. Representing a new vision where innovation meets life-changing possibilities. Discover more. Dream bigger. Move forward!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/BIOGEN.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="BLACKROCK"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="BLACKROCK"
 display_decimals=7
-desc=""
+desc="BLACKROCK TOKEN – Inspired by global finance, strategic vision, and financial innovation. Representing strength, ambition, and a world of evolving opportunities. Think boldly. Build the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/BLACKROCK.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="BROADCOM"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="BROADCOM"
 display_decimals=7
-desc=""
+desc="BROADCOM TOKEN – Powered by the spirit of semiconductor innovation and global connectivity. Inspired by technology that drives the digital world forward. Connect ideas. Accelerate progress. Shape tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/BROADCOM.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="BLOCK"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="BLOCK"
 display_decimals=7
-desc=""
+desc="BLOCK TOKEN – Inspired by digital payments, financial freedom, and next-generation technology. Empowering a new era of connectivity and endless possibilities. Break limits. Build tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/BLOCK.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="COCACOLA"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="COCACOLA"
 display_decimals=7
-desc=""
+desc="COCA-COLA TOKEN – Inspired by refreshment, happiness, and timeless global energy. Bringing a bold spirit of connection, excitement, and endless possibilities. Feel the energy. Share the moment. Spark the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/COCACOLA.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="CLOUDFLARE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="CLOUDFLARE"
 display_decimals=7
-desc=""
+desc="CLOUDFLARE TOKEN – Inspired by internet security, global connectivity, and the power of digital innovation. Built around a vision of a faster, safer, and more connected world. Protect. Connect. Accelerate!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/CLOUDFLARE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="COINBASE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="COINBASE"
 display_decimals=7
-desc=""
+desc="COINBASE TOKEN – Inspired by the evolution of digital finance and the limitless potential of blockchain technology. A bold vision for the next generation of crypto innovation. Trade ideas. Embrace change. Shape the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/COINBASE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="CORPAY"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="CORPAY"
 display_decimals=7
-desc=""
+desc="CORPAY TOKEN – Inspired by global payments, financial innovation, and seamless transactions. Bringing a powerful vision of speed, connectivity, and a borderless digital economy. Pay smarter. Move faster. Think global!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/CORPAY.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="DEERE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="DEERE"
 display_decimals=7
-desc=""
+desc="DEERE TOKEN – Inspired by agricultural power, advanced machinery, and the spirit of progress. Celebrating the strength that builds, grows, and transforms the world. Grow stronger. Drive innovation. Harvest the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/DEERE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="DOLLARTREE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="DOLLARTREE"
 display_decimals=7
-desc=""
+desc="DOLLAR TREE TOKEN – Inspired by smart value, everyday opportunities, and the power of commerce. A fresh vision of accessibility, ambition, and digital possibilities. Think smart. Move forward. Create value!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/DOLLARTREE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="EVERGY"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="EVERGY"
 display_decimals=7
-desc=""
+desc="EVERGY TOKEN – Inspired by clean energy, electric innovation, and a brighter tomorrow. Bringing the spirit of power, progress, and endless possibilities to the digital world. Power the future. Ignite new horizons!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/EVERGY.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="FEDEX"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="FEDEX"
 display_decimals=7
-desc=""
+desc="FEDEX TOKEN – Inspired by global logistics, speed, and unstoppable connectivity. Celebrating a world where every second counts and every destination brings new opportunities. Deliver innovation. Move the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/FEDEX.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="FERRARI"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="FERRARI"
 display_decimals=7
-desc=""
+desc="FERRARI TOKEN – Born from the spirit of speed, luxury, and racing excellence. Inspired by unstoppable performance and a passion for pushing boundaries. Feel the power. Chase the impossible. Drive the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/FERRARI.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="HSBC"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="HSBC"
 display_decimals=7
-desc=""
+desc="HSBC TOKEN – Inspired by global finance, international connections, and the power of ambition. Representing a world without borders, where opportunity meets innovation. Think worldwide. Connect boldly. Move forward!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/HSBC.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="IQ"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="IQ"
 display_decimals=7
-desc=""
+desc="IQ TOKEN – Driven by intelligence, innovation, and limitless imagination. A symbol of bold thinking and next-generation possibilities in the digital universe. Think smarter. Dream bigger. Unlock the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/IQ.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="KEYCORP"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="KEYCORP"
 display_decimals=7
-desc=""
+desc="KEYCORP TOKEN – Inspired by financial strength, smart banking, and new opportunities. Unlocking a vision of progress, innovation, and a more connected digital economy. Unlock potential. Open new doors. Shape tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/KEYCORP.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="MERLINCHAIN"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="MERLINCHAIN"
 display_decimals=7
-desc=""
+desc="MERLINCHAIN TOKEN – Powered by blockchain innovation and the magic of decentralized technology. Bringing speed, creativity, and limitless possibilities into the evolving crypto universe. Think beyond. Build boldly. Transform tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/MERLINCHAIN.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="META"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="META"
 display_decimals=7
-desc=""
+desc="META TOKEN – Inspired by virtual worlds, artificial intelligence, and the limitless power of human connection. Exploring new digital dimensions where imagination becomes innovation. Connect beyond limits. Create the next reality!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/META.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="MICROSOFT"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="MICROSOFT"
 display_decimals=7
-desc=""
+desc="MICROSOFT TOKEN – Inspired by technological excellence, artificial intelligence, and digital transformation. Driving a vision of smarter solutions and limitless innovation. Think forward. Innovate boldly. Shape the digital future!</Writing"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/MICROSOFT.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="NIKE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="NIKE"
 display_decimals=7
-desc=""
+desc="NIKE TOKEN – Inspired by speed, determination, and the spirit of champions. Representing bold ambition, unstoppable energy, and the courage to go beyond limits. Just move forward. Break barriers. Own the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/NIKE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="NOVARTIS"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="NOVARTIS"
 display_decimals=7
-desc=""
+desc="NOVARTIS TOKEN – Inspired by medical breakthroughs, scientific excellence, and the pursuit of a healthier world. Celebrating innovation that transforms possibilities into progress. Discover. Innovate. Inspire a better tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/NOVARTIS.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="ONECHAIN"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="ONECHAIN"
 display_decimals=7
-desc=""
+desc="ONECHAIN TOKEN – Inspired by blockchain connectivity, decentralized innovation, and a borderless digital future. Bringing networks, ideas, and opportunities together in one powerful vision. One network. Infinite possibilities. Endless progress!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/ONECHAIN.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="PEPSICO"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="PEPSICO"
 display_decimals=7
-desc=""
+desc="PEPSICO TOKEN – Inspired by bold flavors, global culture, and unstoppable energy. Bringing a fresh wave of excitement, creativity, and digital possibilities. Taste the energy. Feel the momentum. Refresh the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/PEPSICO.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="PFIZER"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="PFIZER"
 display_decimals=7
-desc=""
+desc="PFIZER TOKEN – Inspired by scientific discovery, medical innovation, and a vision for a healthier tomorrow. Representing the power of research, progress, and groundbreaking possibilities. Advance science. Inspire change. Shape tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/PFIZER.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="PULTEGROUP."
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="PULTEGROUP."
 display_decimals=7
-desc=""
+desc="PULTEGROUP TOKEN – Inspired by modern living, architectural vision, and the power of building dreams. Representing growth, creativity, and the future of connected communities. Build boldly. Dream bigger. Create tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/PULTEGROUP.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="PURR"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="PURR"
 display_decimals=7
-desc=""
+desc="PURR TOKEN – Bringing playful energy, bold personality, and a fresh spirit to the crypto universe. A unique symbol of community, creativity, and digital excitement. Stay curious. Make noise. Purr into the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/PURR.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="QUALCOMM"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="QUALCOMM"
 display_decimals=7
-desc=""
+desc="QUALCOMM TOKEN – Inspired by wireless innovation, advanced chips, and next-generation connectivity. Powering a vision of smarter technology and a world without limits. Connect faster. Think smarter. Lead tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/QUALCOMM.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="ROBLOX"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="ROBLOX"
 display_decimals=7
-desc=""
+desc="ROBLOX TOKEN – Inspired by creativity, gaming adventures, and limitless virtual worlds. Celebrating imagination, digital communities, and the power to create new experiences. Play boldly. Build freely. Level up the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/ROBLOX.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="RTX"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="RTX"
 display_decimals=7
-desc=""
+desc="RTX TOKEN – Inspired by aerospace excellence, advanced engineering, and next-generation defense technology. Representing precision, power, and the ambition to push beyond boundaries. Engineer greatness. Reach higher. Shape the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/RTX.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="SHELL"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="SHELL"
 display_decimals=7
-desc=""
+desc="SHELL TOKEN – Inspired by global energy, industrial strength, and the transformation of tomorrow. Representing ambition, innovation, and the power to fuel new possibilities. Energize progress. Power beyond limits. Drive the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/SHELL.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="SPOTIFY"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="SPOTIFY"
 display_decimals=7
-desc=""
+desc="SPOTIFY TOKEN – Inspired by the universal language of music, creativity, and digital culture. Bringing rhythm, imagination, and vibrant energy to the blockchain universe. Feel the beat. Create your vibe. Let the future play!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/SPOTIFY.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="SUSHISWAP"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="SUSHISWAP"
 display_decimals=7
-desc=""
+desc="SUSHISWAP TOKEN – Inspired by decentralized finance, seamless token exchanges, and the freedom of Web3. Bringing fresh energy to the evolving DeFi universe. Swap freely. Think globally. Ride the wave of innovation!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/SUSHISWAP.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="TARGET"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="TARGET"
 display_decimals=7
-desc=""
+desc="TARGET TOKEN – Inspired by ambition, precision, and the power of smart commerce. Representing a bold vision where innovation meets opportunity and every goal opens a new horizon. Aim higher. Move smarter. Hit the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/TARGET.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="TESLA"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="TESLA"
 display_decimals=7
-desc=""
+desc="TESLA TOKEN – Inspired by electric power, futuristic mobility, and revolutionary technology. Driven by bold ideas and the ambition to redefine tomorrow. Charge forward. Break boundaries. Accelerate the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/TESLA.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="TEXAS"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="TEXAS"
 display_decimals=7
-desc=""
+desc="TEXAS TOKEN – Inspired by freedom, bold ambition, and the unstoppable spirit of the Lone Star State. A symbol of strength, independence, and limitless horizons. Stand strong. Dream big. Ride into the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/TEXAS.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="TORONTOBANK"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="TORONTOBANK"
 display_decimals=7
-desc=""
+desc="TORONTOBANK TOKEN – Inspired by financial excellence, global banking, and the strength of modern markets. Representing trust, ambition, and a new wave of digital opportunities. Build confidence. Unlock possibilities. Move forward!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/TORONTOBANK.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="VALE."
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="VALE."
 display_decimals=7
-desc=""
+desc="VALE TOKEN – Inspired by natural resources, industrial power, and the foundations of global progress. Representing strength, ambition, and the energy of a transforming world. Mine new opportunities. Build boldly. Power tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/VALE.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="VERIZON"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="VERIZON"
 display_decimals=7
-desc=""
+desc="VERIZON TOKEN – Inspired by powerful connectivity, digital communication, and a world without boundaries. Celebrating the technology that brings people, ideas, and opportunities closer together. Stay connected. Go further. Shape the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/VERIZON.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="VISA"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="VISA"
 display_decimals=7
-desc=""
+desc="VISA TOKEN – Inspired by global payments, financial freedom, and seamless digital transactions. Connecting people and possibilities in an ever-evolving financial world. Pay without limits. Connect worldwide. Move into tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/VISA.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="WALMART"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="WALMART"
 display_decimals=7
-desc=""
+desc="WALMART TOKEN – Inspired by global retail, everyday value, and the power of worldwide commerce. Representing ambition, accessibility, and a marketplace full of possibilities. Think bigger. Create value. Move the world forward!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/WALMART.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code=""
+code="WEMIX"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
+name="WEMIX"
 display_decimals=7
-desc=""
+desc="WEMIX TOKEN – Fueled by blockchain gaming, digital ownership, and the evolution of Web3 entertainment. Bringing players, creators, and communities into a new digital dimension. Play. Connect. Own the future!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
-is_unlimited=true
-
-[[CURRENCIES]]
-code=""
-issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
-display_decimals=7
-desc=""
-conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
-is_unlimited=true
-
-[[CURRENCIES]]
-code=""
-issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name=""
-display_decimals=7
-desc=""
-conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
-image="https://mccxlm.pages.dev/assets/.png"
+image="https://mccxlm.pages.dev/assets/WEMIX.png"
 is_unlimited=true
