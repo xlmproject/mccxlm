@@ -308,9 +308,9 @@ image="https://mccxlm.pages.dev/assets/PFIZER.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code="PULTEGROUP."
+code="PULTEGROUP"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name="PULTEGROUP."
+name="PULTEGROUP"
 display_decimals=7
 desc="PULTEGROUP TOKEN – Inspired by modern living, architectural vision, and the power of building dreams. Representing growth, creativity, and the future of connected communities. Build boldly. Dream bigger. Create tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
