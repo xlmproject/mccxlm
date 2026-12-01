@@ -428,9 +428,9 @@ image="https://mccxlm.pages.dev/assets/TORONTOBANK.png"
 is_unlimited=true
 
 [[CURRENCIES]]
-code="VALE."
+code="VALE"
 issuer="GD5XJ7HDZ2TQ3V2KVEL6Q527QRKM6NF2QH2JFG37BP4MW6MCTFDDMMCC"
-name="VALE."
+name="VALE"
 display_decimals=7
 desc="VALE TOKEN – Inspired by natural resources, industrial power, and the foundations of global progress. Representing strength, ambition, and the energy of a transforming world. Mine new opportunities. Build boldly. Power tomorrow!"
 conditions="Verify the asset code and full issuer address before establishing a trustline or trading. Digital assets are volatile and may have limited liquidity."
